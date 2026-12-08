@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">SDG 3 Good Health and Well-Being</title>
+  <desc id="desc">Green square with the number 3, the words Good Health and Well-Being, and a white health heartbeat icon.</desc>
+  <rect width="512" height="512" rx="0" fill="#4C9F38"/>
+  <text x="38" y="86" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="38" y="148" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">GOOD HEALTH</text>
+  <text x="38" y="190" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">AND WELL-BEING</text>
+  <g fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M88 360h62l22-42 30 80 42-128 31 90 24-48h60"/>
+    <path d="M256 446c-12-10-24-20-35-30-52-46-89-81-89-128 0-37 28-67 65-67 24 0 43 12 59 31 16-19 35-31 59-31 37 0 65 30 65 67 0 47-37 82-89 128-11 10-23 20-35 30z"/>
+  </g>
+</svg>
